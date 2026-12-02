@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'SG';font-weight:700;src:url('../fuentes/space-grotesk-latin-700-normal.woff2')}
+@font-face{font-family:'SG';font-weight:500;src:url('../fuentes/space-grotesk-latin-500-normal.woff2')}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B2545;font-family:Inter,sans-serif;color:#fff}
+.abs{position:absolute;left:0;right:0}
+.sc{position:absolute;inset:0;opacity:0}
+.sg{font-family:'SG',sans-serif;font-weight:700}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pill{width:50px;height:100px;border-radius:25px;display:inline-block;margin:6px;transition:none}
+.opt{background:#13315C;border-radius:24px;padding:26px 34px;font-size:46px;font-weight:500}
+.opt b{color:#F5B700;font-family:'SG'}
+</style></head>
+<body>
+<!-- cabecera fija -->
+<div class="abs" style="top:70px;padding:0 80px;display:flex;align-items:center;justify-content:space-between;z-index:5">
+  <div style="display:flex;align-items:center;gap:18px">
+    <svg width="72" height="72" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#13315C"/><path d="M28 36 L50 60 L72 36 M50 60 L50 82" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="50" cy="24" r="9" fill="#F5B700"/></svg>
+    <div class="sg" style="font-size:46px">yachay</div>
+  </div>
+  <div class="sg" style="font-size:26px;letter-spacing:.14em;color:#F5B700;font-weight:500">CERTEZAS</div>
+</div>
+<div class="abs" style="top:0;height:10px;background:#13315C;z-index:5"><div id="prog" style="height:100%;width:0;background:#F5B700"></div></div>
+
+<!-- 1 gancho -->
+<div class="sc center" id="s1" style="padding:0 90px">
+  <div class="sg" style="font-size:118px;line-height:1.02;letter-spacing:-.02em">¿La resuelves en <span style="color:#F5B700">menos de 1 minuto?</span></div>
+  <div style="margin-top:50px;font-size:40px;color:#C9D3E3">Pregunta tipo admisión San Marcos</div>
+</div>
+
+<!-- 2 pregunta -->
+<div class="sc" id="s2" style="padding:0 80px;display:flex;flex-direction:column;justify-content:center">
+  <div style="display:flex;align-items:center;justify-content:space-between"><div class="sg" style="font-size:30px;letter-spacing:.14em;color:#C9D3E3;font-weight:500">PREGUNTA</div><div id="badge" class="sg" style="opacity:0;background:#F5B700;color:#0B2545;border-radius:999px;padding:12px 26px;font-size:28px">Tipo San Marcos 2026-II · Medicina</div></div>
+  <div class="sg" style="font-size:62px;line-height:1.2;margin-top:24px">En un cajón hay jeringas mezcladas. ¿Cuántas sacar, como mínimo, para tener <span style="color:#F5B700">al menos 2 de cada capacidad?</span></div>
+  <div id="rowsQ" style="margin-top:56px;display:flex;flex-direction:column;gap:22px"></div>
+  <div id="optsQ" style="margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px"></div>
+</div>
+
+<!-- 3 pausa -->
+<div class="sc center" id="s3">
+  <div class="sg" style="font-size:96px">Pausa y piénsalo</div>
+  <div class="sg" id="count" style="font-size:340px;color:#F5B700;line-height:1;margin-top:40px">3</div>
+</div>
+
+<!-- 4 clave -->
+<div class="sc center" id="s4" style="padding:0 90px">
+  <div class="sg" style="font-size:34px;letter-spacing:.14em;color:#F5B700;font-weight:500">LA CLAVE</div>
+  <div class="sg" style="font-size:120px;line-height:1.02;margin-top:30px">Piensa en el<br>peor de los casos</div>
+  <div style="font-size:46px;line-height:1.4;color:#C9D3E3;margin-top:50px">La mala suerte te da primero<br>todo lo que <b style="color:#fff">no necesitas</b>.</div>
+</div>
+
+<!-- 5 construcción -->
+<div class="sc" id="s5" style="padding:0 80px;display:flex;flex-direction:column;justify-content:center">
+  <div id="rowsB" style="display:flex;flex-direction:column;gap:40px"></div>
+  <div class="center" style="margin-top:80px">
+    <div style="font-size:40px;color:#C9D3E3">Extracciones</div>
+    <div class="sg" id="tot" style="font-size:230px;line-height:1;color:#F5B700">0</div>
+  </div>
+</div>
+
+<!-- 6 respuesta -->
+<div class="sc center" id="s6">
+  <div class="sg" style="font-size:120px">9 + 7 + 2 = <span style="color:#F5B700">18</span></div>
+  <div class="sg" id="ans" style="margin-top:70px;background:#1F7A52;border-radius:32px;padding:40px 70px;font-size:84px">Respuesta: D) 18</div>
+</div>
+
+<!-- 7 fija -->
+<div class="sc center" id="s7" style="padding:0 90px">
+  <div class="sg" style="font-size:40px;letter-spacing:.14em;color:#F5B700;font-weight:500">LA FIJA</div>
+  <div class="sg" style="font-size:96px;line-height:1.08;margin-top:30px">En certezas, agota primero los grupos <span style="color:#F5B700">más grandes</span>.</div>
+  <div style="margin-top:110px;font-size:44px;color:#C9D3E3">Síguenos en</div>
+  <div class="sg" style="font-size:88px;margin-top:10px">@yachaycachimbo</div>
+  <div class="sg" style="font-size:34px;letter-spacing:.2em;color:#F5B700;margin-top:30px">LAS REALES FIJAS</div>
+</div>
+
+<script>
+const G=[{n:9,ml:'10 mL',c:'#F5B700'},{n:7,ml:'5 mL',c:'#C9D3E3'},{n:5,ml:'3 mL',c:'#4FB286'}];
+function rows(id){const r=document.getElementById(id);G.forEach((g,i)=>{const d=document.createElement('div');d.style.cssText='display:flex;align-items:center;gap:20px';
+ d.innerHTML=`<div class="sg" style="width:170px;font-size:44px;color:${g.c}">${g.ml}</div><div style="flex:1">`+Array.from({length:g.n},(_,k)=>`<span class="pill" data-g="${i}" data-k="${k}" style="background:${g.c}"></span>`).join('')+`</div><div class="sg" style="width:70px;text-align:right;font-size:52px;color:${g.c}">${g.n}</div>`;r.appendChild(d)})}
+rows('rowsQ');rows('rowsB');
+const O=document.getElementById('optsQ');['A) 6','B) 10','C) 16','D) 18','E) 21'].forEach(s=>{const d=document.createElement('div');d.className='opt';d.innerHTML='<b>'+s.slice(0,2)+'</b>'+s.slice(2);O.appendChild(d)});
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+let T=null,TOTAL=1;
+window.setup=(t,total)=>{T=t;TOTAL=total};
+function vis(el,t,a,b,f=.35){const i=ease((t-a)/f),o=ease((b-t)/f);const v=Math.min(i,o);el.style.opacity=v;el.style.transform=`translateY(${(1-i)*40}px)`;return v}
+window.frame=(t)=>{
+ document.getElementById('prog').style.width=(100*t/TOTAL)+'%';
+ const ids=['s1','s2','s3','s4','s5','s6','s7'];
+ ids.forEach((id,i)=>vis(document.getElementById(id),t,T[i],T[i+1]));
+ // pregunta: filas y opciones aparecen
+ const q=document.querySelectorAll('#rowsQ .pill');q.forEach((p,j)=>{const a=T[1]+0.8+j*0.06;p.style.opacity=ease((t-a)/.25);p.style.transform=`scale(${0.6+0.4*ease((t-a)/.25)})`});
+ document.querySelectorAll('#optsQ .opt').forEach((p,j)=>{const a=T[1]+(T[2]-T[1])*0.62+j*0.18;p.style.opacity=ease((t-a)/.3)});
+ // cuenta regresiva
+ const span=T[3]-T[2];const k=Math.max(1,3-Math.floor((t-T[2])/(span/3)));document.getElementById('count').textContent=k;
+ // construcción: eventos E=[e1,e2,e3]
+ const E=window.EV||[T[4]+0.5,T[4]+(T[5]-T[4])*.35,T[4]+(T[5]-T[4])*.62];
+ let tot=0;
+ document.querySelectorAll('#rowsB .pill').forEach(p=>{const g=+p.dataset.g,kk=+p.dataset.k;let take=false,a=0;
+  if(g===0){a=E[0]+kk*0.12;take=true}else if(g===1){a=E[1]+kk*0.12;take=true}else if(g===2&&kk<2){a=E[2]+kk*0.3;take=true}
+  const x=take?ease((t-a)/.25):0; if(take&&t>=a)tot++;
+  p.style.opacity=1-0.75*x; p.style.transform=`translateY(${-30*x}px)`; p.style.outline=(g===2&&kk<2&&x>0)?'6px solid #fff':'none'});
+ document.getElementById('tot').textContent=tot;
+ const bd=document.getElementById('badge');const bx=ease((t-(window.BADGE||1e9))/.35);bd.style.opacity=bx;bd.style.transform=`scale(${0.8+0.2*bx})`;
+ const an=document.getElementById('ans');const ax=ease((t-(window.ANS||T[5]+1.2))/.3);an.style.opacity=ax;an.style.transform=`scale(${0.85+0.15*ax})`;
+};
+</script>
+</body></html>
