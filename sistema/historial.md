@@ -4,3 +4,6 @@
 - 2026-12-04 · lo que siempre viene · Habilidad Verbal · comprensión lectora: 4 preguntas clásicas
 - 2026-12-09 · pregunta resuelta · Aritmética · promedios (suma total y cantidad)
 - 2026-12-11 · lo que siempre viene · HLM · verdades y mentiras en 3 pasos
+- 2026-12-14 · método · práctica intercalada (mezclar temas)
+- 2026-12-16 · pregunta resuelta (reel pendiente) · Ciencias (Química) · pH de una dilución (C1V1=C2V2)
+- 2026-12-18 · lo que siempre viene · HLM · ordenamiento lineal de información

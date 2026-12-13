@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'SG';font-weight:700;src:url('../../sistema/fuentes/space-grotesk-latin-700-normal.woff2')}
+@font-face{font-family:'SG';font-weight:500;src:url('../../sistema/fuentes/space-grotesk-latin-500-normal.woff2')}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B2545;font-family:Inter,sans-serif;color:#fff}
+.abs{position:absolute;left:0;right:0}
+.sc{position:absolute;inset:0;opacity:0}
+.sg{font-family:'SG',sans-serif;font-weight:700}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pill{width:50px;height:100px;border-radius:25px;display:inline-block;margin:6px;transition:none}
+.opt{background:#13315C;border-radius:24px;padding:26px 34px;font-size:46px;font-weight:500}
+.opt b{color:#F5B700;font-family:'SG'}
+</style></head>
+<body>
+<!-- cabecera fija -->
+<div class="abs" style="top:70px;padding:0 80px;display:flex;align-items:center;justify-content:space-between;z-index:5">
+  <div style="display:flex;align-items:center;gap:18px">
+    <svg width="72" height="72" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#13315C"/><path d="M28 36 L50 60 L72 36 M50 60 L50 82" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="50" cy="24" r="9" fill="#F5B700"/></svg>
+    <div class="sg" style="font-size:46px">yachay</div>
+  </div>
+  <div class="sg" style="font-size:26px;letter-spacing:.14em;color:#F5B700;font-weight:500">QUÍMICA · pH</div>
+</div>
+<div class="abs" style="top:0;height:10px;background:#13315C;z-index:5"><div id="prog" style="height:100%;width:0;background:#F5B700"></div></div>
+
+<!-- 1 gancho -->
+<div class="sc center" id="s1" style="padding:0 90px">
+  <div class="sg" style="font-size:118px;line-height:1.02;letter-spacing:-.02em">¿Sacas este pH <span style="color:#F5B700">sin calculadora?</span></div>
+  <div style="margin-top:50px;font-size:40px;color:#C9D3E3">Pregunta tipo admisión · Química</div>
+</div>
+
+<!-- 2 pregunta -->
+<div class="sc" id="s2" style="padding:0 80px;display:flex;flex-direction:column;justify-content:center">
+  <div style="display:flex;align-items:center;justify-content:space-between"><div class="sg" style="font-size:30px;letter-spacing:.14em;color:#C9D3E3;font-weight:500">PREGUNTA</div><div id="badge" class="sg" style="opacity:0;background:#F5B700;color:#0B2545;border-radius:999px;padding:12px 26px;font-size:28px">Tipo San Marcos · Ciencias</div></div>
+  <div class="sg" style="font-size:56px;line-height:1.2;margin-top:24px">Rosa diluye <span style="color:#F5B700">50 mL de HCl 0,02 M</span> con agua hasta <span style="color:#F5B700">400 mL</span>. ¿Cuál es el pH final?</div>
+  <div style="font-size:36px;color:#C9D3E3;margin-top:14px">Dato: log 2 = 0,3 · el HCl se ioniza por completo</div>
+  <div style="margin-top:50px;display:flex;align-items:flex-end;justify-content:center;gap:60px;height:400px">
+    <div class="center"><div style="width:170px;height:330px;border:6px solid #C9D3E3;border-top:none;border-radius:0 0 28px 28px;position:relative;overflow:hidden"><div style="position:absolute;left:0;right:0;bottom:0;height:12.5%;background:#F5B700"></div></div><div class="sg" style="font-size:44px;color:#F5B700;margin-top:14px">50 mL</div></div>
+    <div class="sg" style="font-size:70px;color:#C9D3E3;padding-bottom:140px">+ agua →</div>
+    <div class="center"><div style="width:170px;height:330px;border:6px solid #C9D3E3;border-top:none;border-radius:0 0 28px 28px;position:relative;overflow:hidden"><div style="position:absolute;left:0;right:0;bottom:0;height:100%;background:rgba(245,183,0,.35)"></div></div><div class="sg" style="font-size:44px;color:#F5B700;margin-top:14px">400 mL</div></div>
+  </div>
+  <div id="optsQ" style="margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px"></div>
+</div>
+
+<!-- 3 pausa -->
+<div class="sc center" id="s3">
+  <div class="sg" style="font-size:96px">Pausa y piénsalo</div>
+  <div class="sg" id="count" style="font-size:340px;color:#F5B700;line-height:1;margin-top:40px">3</div>
+</div>
+
+<!-- 4 clave -->
+<div class="sc center" id="s4" style="padding:0 90px">
+  <div class="sg" style="font-size:34px;letter-spacing:.14em;color:#F5B700;font-weight:500">LA CLAVE</div>
+  <div class="sg" style="font-size:120px;line-height:1.02;margin-top:30px">Al diluir, los<br>moles no cambian</div>
+  <div style="font-size:46px;line-height:1.4;color:#C9D3E3;margin-top:50px">Cambia el volumen,<br>pero <b style="color:#fff">no la cantidad de H⁺</b>.</div>
+</div>
+
+<!-- 5 construcción -->
+<div class="sc center" id="s5" style="padding:0 80px">
+  <div class="sg" id="l1" style="font-size:76px;line-height:1.2">0,02 × 50 = <span style="color:#F5B700">1 mmol</span></div>
+  <div class="sg" id="l2" style="font-size:76px;line-height:1.2;margin-top:50px">1 ÷ 400 = <span style="color:#F5B700">1/400 M</span></div>
+  <div class="sg" id="l3" style="font-size:76px;line-height:1.2;margin-top:50px">pH = log 400<br>= 2 + 2(0,3)</div>
+  <div class="sg" id="tot" style="font-size:210px;line-height:1;color:#F5B700;margin-top:50px">2,6</div>
+</div>
+
+<!-- 6 respuesta -->
+<div class="sc center" id="s6">
+  <div class="sg" style="font-size:120px">pH = <span style="color:#F5B700">2,6</span></div>
+  <div class="sg" id="ans" style="margin-top:70px;background:#1F7A52;border-radius:32px;padding:40px 70px;font-size:84px">Respuesta: C) 2,6</div>
+</div>
+
+<!-- 7 fija -->
+<div class="sc center" id="s7" style="padding:0 90px">
+  <div class="sg" style="font-size:40px;letter-spacing:.14em;color:#F5B700;font-weight:500">LA FIJA</div>
+  <div class="sg" style="font-size:96px;line-height:1.08;margin-top:30px">Al diluir, los <span style="color:#F5B700">moles no cambian</span>: C₁V₁ = C₂V₂.</div>
+  <div style="margin-top:110px;font-size:44px;color:#C9D3E3">Síguenos en</div>
+  <div class="sg" style="font-size:88px;margin-top:10px">@yachaycachimbo</div>
+  <div class="sg" style="font-size:34px;letter-spacing:.2em;color:#F5B700;margin-top:30px">LAS REALES FIJAS</div>
+</div>
+
+<script>
+const O=document.getElementById('optsQ');['A) 1,7','B) 2,0','C) 2,6','D) 3,0','E) 3,4'].forEach(s=>{const d=document.createElement('div');d.className='opt';d.innerHTML='<b>'+s.slice(0,2)+'</b>'+s.slice(2);O.appendChild(d)});
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+let T=null,TOTAL=1;
+window.setup=(t,total)=>{T=t;TOTAL=total};
+function vis(el,t,a,b,f=.35){const i=ease((t-a)/f),o=ease((b-t)/f);const v=Math.min(i,o);el.style.opacity=v;el.style.transform=`translateY(${(1-i)*40}px)`;return v}
+window.frame=(t)=>{
+ document.getElementById('prog').style.width=(100*t/TOTAL)+'%';
+ const ids=['s1','s2','s3','s4','s5','s6','s7'];
+ ids.forEach((id,i)=>vis(document.getElementById(id),t,T[i],T[i+1]));
+ document.querySelectorAll('#optsQ .opt').forEach((p,j)=>{const a=T[1]+(T[2]-T[1])*0.62+j*0.18;p.style.opacity=ease((t-a)/.3)});
+ // cuenta regresiva
+ const span=T[3]-T[2];const k=Math.max(1,3-Math.floor((t-T[2])/(span/3)));document.getElementById('count').textContent=k;
+ const E=window.EV||[T[4]+0.5,T[4]+(T[5]-T[4])*.35,T[4]+(T[5]-T[4])*.62];
+ ['l1','l2','l3'].forEach((id,i)=>{const x=ease((t-E[i])/.35);const el=document.getElementById(id);el.style.opacity=x;el.style.transform=`translateY(${(1-x)*30}px)`});
+ const tx=ease((t-(E[2]+1.0))/.35);const tt=document.getElementById('tot');tt.style.opacity=tx;tt.style.transform=`scale(${0.85+0.15*tx})`;
+ const bd=document.getElementById('badge');const bx=ease((t-(window.BADGE||1e9))/.35);bd.style.opacity=bx;bd.style.transform=`scale(${0.8+0.2*bx})`;
+ const an=document.getElementById('ans');const ax=ease((t-(window.ANS||T[5]+1.2))/.3);an.style.opacity=ax;an.style.transform=`scale(${0.85+0.15*ax})`;
+};
+</script>
+</body></html>
