@@ -7,3 +7,6 @@
 - 2026-12-14 · método · práctica intercalada (mezclar temas)
 - 2026-12-16 · pregunta resuelta (reel pendiente) · Ciencias (Química) · pH de una dilución (C1V1=C2V2)
 - 2026-12-18 · lo que siempre viene · HLM · ordenamiento lineal de información
+- 2026-12-21 · método · autoexplicación (explicar cada paso en voz alta)
+- 2026-12-23 · pregunta resuelta (reel pendiente) · Matemáticas (Álgebra) · inecuación con valor absoluto, contar enteros
+- 2026-12-25 · lo que siempre viene · Lenguaje · acentuación: agudas, graves y esdrújulas
