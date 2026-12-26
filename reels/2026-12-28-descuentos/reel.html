@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'SG';font-weight:700;src:url('../../sistema/fuentes/space-grotesk-latin-700-normal.woff2')}
+@font-face{font-family:'SG';font-weight:500;src:url('../../sistema/fuentes/space-grotesk-latin-500-normal.woff2')}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B2545;font-family:Inter,sans-serif;color:#fff}
+.abs{position:absolute;left:0;right:0}
+.sc{position:absolute;inset:0;opacity:0}
+.sg{font-family:'SG',sans-serif;font-weight:700}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pill{width:50px;height:100px;border-radius:25px;display:inline-block;margin:6px;transition:none}
+.opt{background:#13315C;border-radius:24px;padding:26px 34px;font-size:46px;font-weight:500}
+.opt b{color:#F5B700;font-family:'SG'}
+</style></head>
+<body>
+<!-- cabecera fija -->
+<div class="abs" style="top:70px;padding:0 80px;display:flex;align-items:center;justify-content:space-between;z-index:5">
+  <div style="display:flex;align-items:center;gap:18px">
+    <svg width="72" height="72" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#13315C"/><path d="M18 40 Q34 30 50 44 Q66 30 82 40 V76 Q66 66 50 78 Q34 66 18 76 Z" fill="#fff"/><path d="M33 66 V47 L50 62 L67 47 V66" stroke="#0B2545" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="50" cy="22" r="8" fill="#F5B700"/><path d="M50 8 V4 M36 14 L33 11 M64 14 L67 11" stroke="#F5B700" stroke-width="3" stroke-linecap="round"/></svg>
+    <div class="sg" style="font-size:46px">Mente<span style="color:#F5B700">Pre</span></div>
+  </div>
+  <div class="sg" style="font-size:26px;letter-spacing:.14em;color:#F5B700;font-weight:500">ARITMÉTICA · PORCENTAJES</div>
+</div>
+<div class="abs" style="top:0;height:10px;background:#13315C;z-index:5"><div id="prog" style="height:100%;width:0;background:#F5B700"></div></div>
+
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="font-size:112px;line-height:1.08;margin-top:0px">¿20 % + 10 % = <span style="color:#F5B700">30 %</span> de descuento?</div><div class="" style="font-size:90px;line-height:1.35;color:#C9D3E3;margin-top:70px" data-at="3.44">¡Cuidado!</div></div>
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="font-size:38px;letter-spacing:.14em;color:#F5B700;font-weight:500">PREGUNTA</div><div class="sg" style="font-size:58px;line-height:1.22;margin-top:30px">Una casaca cuesta <span style="color:#F5B700">S/ 200</span>. Le bajan 20 % y, sobre ese precio, 10 % más. ¿Cuánto pagas?</div><div class="" style="width:100%;margin-top:60px;display:flex;flex-direction:column;gap:18px;text-align:left"><div class="opt" style="" data-at="12.88"><b>A)</b> S/ 140</div><div class="opt" style="" data-at="14.76"><b>B)</b> S/ 144</div><div class="opt" style="" data-at="16.84"><b>C)</b> S/ 150</div><div class="opt" style="" data-at="18.72"><b>D)</b> S/ 156</div><div class="opt" style="" data-at="20.96"><b>E)</b> S/ 160</div></div></div>
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="font-size:96px;line-height:1.08;margin-top:0px">Pausa y piénsalo</div><div class="" style="position:relative;width:100%;height:360px;font-size:340px;color:#F5B700;line-height:1;margin-top:40px"><div class="sg" style="position:absolute;left:0;right:0" data-at="24.48" data-to="25.6">3</div><div class="sg" style="position:absolute;left:0;right:0" data-at="25.6" data-to="26.32">2</div><div class="sg" style="position:absolute;left:0;right:0" data-at="26.32" data-to="27.08">1</div></div></div>
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="font-size:38px;letter-spacing:.14em;color:#F5B700;font-weight:500">LA CLAVE</div><div class="sg" style="font-size:92px;line-height:1.08;margin-top:30px">El segundo descuento va sobre el <span style="color:#F5B700">precio nuevo</span></div></div>
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="width:100%;background:#13315C;border-radius:28px;padding:30px 36px;font-size:64px;line-height:1.25;margin-top:28px" data-at="31.0">20 % de 200 = 40</div><div class="sg" style="width:100%;background:#13315C;border-radius:28px;padding:30px 36px;font-size:64px;line-height:1.25;margin-top:28px" data-at="33.5">Quedan <span style="color:#F5B700">S/ 160</span></div><div class="sg" style="width:100%;background:#13315C;border-radius:28px;padding:30px 36px;font-size:64px;line-height:1.25;margin-top:60px" data-at="35.12">10 % de 160 = 16</div><div class="sg" style="width:100%;background:#13315C;border-radius:28px;padding:30px 36px;font-size:64px;line-height:1.25;margin-top:28px" data-at="37.9">Quedan <span style="color:#F5B700">S/ 144</span></div></div>
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="font-size:130px;line-height:1.08;margin-top:0px">Pagas <span style="color:#F5B700">S/ 144</span></div><div class="sg" style="width:100%;background:#1F7A52;border-radius:28px;padding:30px 36px;font-size:74px;line-height:1.25;margin-top:70px" data-at="40.7">Respuesta: B) S/ 144</div></div>
+<div class="sc center" style="padding:150px 80px 0"><div class="sg" style="font-size:38px;letter-spacing:.14em;color:#F5B700;font-weight:500">LA FIJA</div><div class="sg" style="font-size:90px;line-height:1.08;margin-top:30px">Los descuentos no se suman: <span style="color:#F5B700">uno por uno</span>.</div><div class="" style="font-size:44px;line-height:1.35;color:#C9D3E3;margin-top:100px">Síguenos en</div><div class="sg" style="font-size:88px;line-height:1.08;margin-top:10px">@mentepre.pe</div><div class="sg" style="font-size:34px;letter-spacing:.2em;color:#F5B700;margin-top:30px">LAS REALES FIJAS</div></div>
+<script>
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+let T=null,TOTAL=1;
+window.setup=(t,total)=>{T=t;TOTAL=total};
+window.frame=(t)=>{
+ document.getElementById('prog').style.width=(100*t/TOTAL)+'%';
+ document.querySelectorAll('.sc').forEach((s,i)=>{const a=T[i],b=T[i+1];
+  const v=Math.min(i?ease((t-a)/.3):1, i<T.length-2?ease((b-t)/.3):1);
+  s.style.opacity=t>=a&&t<b?v:0;s.style.transform=`scale(${1+0.025*Math.max(0,Math.min(1,(t-a)/(b-a)))})`});
+ document.querySelectorAll('[data-at]').forEach(e=>{const x=ease((t-e.dataset.at)/.3),out=e.dataset.to?(t<e.dataset.to?1:0):1;
+  e.style.opacity=x*out;e.style.transform=`translateY(${(1-x)*36}px)`});
+};
+</script>
+</body></html>
